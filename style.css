@@ -51,10 +51,12 @@ ol, ul { list-style: none; padding: 0; }
 .jobs p:last-child { margin-top: .4rem; max-width: 38rem; }
 .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
 .projects p { margin-top: .5rem; }
+.lead { grid-column: 1 / -1; }
+.lead h3 { font-size: 1.5rem; }
+.lead p { max-width: 42rem; }
 .tech { font-size: .95rem; }
 .teaching { display: grid; gap: 1.5rem; }
 .logo { width: 52px; height: 52px; padding: 5px; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
-.letter { display: grid; place-items: center; color: #13283c; font-size: 1.6rem; font-weight: 700; line-height: 1; }
 .teaching div { position: relative; padding-left: calc(52px + 1.25rem); min-height: 52px; }
 .teaching .logo { position: absolute; left: 0; top: 0; }
 .tools { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 1.25rem 1.5rem; }

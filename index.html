@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..750&display=swap">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -76,7 +76,7 @@
         <p>Classified the cargo that vessels carry by combining several data sources, reaching an F1 score of 0.9.</p></div>
       </li>
       <li>
-        <span class="logo letter" aria-hidden="true">x</span>
+        <img class="logo" src="logos/xplain.jpg" alt="" width="52" height="52">
         <div><h3>xPlain</h3><p class="role">Junior Data Scientist <span class="when">2015 to 2018</span></p>
         <p>Collected and analysed social media data, and built sales forecasting models.</p></div>
       </li>
@@ -86,6 +86,12 @@
   <section class="wrap split" id="projects">
     <h2>Projects</h2>
     <ul class="projects">
+      <li class="lead"><a href="https://poso.kaiei.workers.dev/"><h3>Greece Electricity Advisor</h3></a>
+        <p>A free web app that estimates what each electricity tariff in Greece would cost your household over the next one or two years. It forecasts wholesale prices and reads your bills in the browser, so they never leave your device.</p>
+        <p class="tech">Python, time series forecasting, FastAPI, Cloudflare</p></li>
+      <li><a href="https://github.com/PantosThn/Satellite-Oil-Storage-Monitoring"><h3>Satellite Oil Storage Monitoring</h3></a>
+        <p>My MSc thesis. Detects oil tanks in satellite images and estimates how much they hold from their shadows.</p>
+        <p class="tech">TensorFlow, YOLOv3, FastAPI, Streamlit</p></li>
       <li><a href="https://github.com/PantosThn/rag-virtual-assistant-course"><h3>Greek Economy RAG Assistant</h3></a>
         <p>A course project that answers questions about the Greek economy from Bank of Greece, IMF and Eurostat documents.</p>
         <p class="tech">LangChain, LangGraph, FastAPI</p></li>
@@ -95,9 +101,6 @@
       <li><a href="https://github.com/PantosThn/Merchant-Vessel-Sensor-Data-Pipeline"><h3>Merchant Vessel Sensor Pipeline</h3></a>
         <p>Cleans position data from ships and adds sea-current features.</p>
         <p class="tech">FastAPI, Pydantic, Docker</p></li>
-      <li><a href="https://github.com/PantosThn/Satellite-Oil-Storage-Monitoring"><h3>Satellite Oil Storage Monitoring</h3></a>
-        <p>My MSc thesis. Detects oil tanks in satellite images and estimates how much they hold from their shadows.</p>
-        <p class="tech">TensorFlow, YOLOv3, FastAPI, Streamlit</p></li>
     </ul>
   </section>
 
@@ -135,7 +138,6 @@
     <dl class="teaching">
       <div><dt><img class="logo" src="logos/ntua.png" alt="" width="52" height="52">MSc Data Science and Machine Learning</dt><dd>National Technical University of Athens, 9.1/10.</dd></div>
       <div><dt><img class="logo" src="logos/unipi.png" alt="" width="52" height="52">BSc Economics</dt><dd>University of Piraeus, first in class.</dd></div>
-      <div><dt><img class="logo" src="logos/tools/tensorflow.svg" alt="" width="52" height="52">TensorFlow Developer Certificate</dt><dd><a href="https://www.credential.net/f14b9d58-7ae6-4d47-be33-b18393006aec">View the credential</a></dd></div>
     </dl>
   </section>
 </main>
