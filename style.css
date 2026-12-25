@@ -54,7 +54,9 @@ ol, ul { list-style: none; padding: 0; }
 .lead { grid-column: 1 / -1; }
 .lead h3 { font-size: 1.5rem; }
 .lead p { max-width: 42rem; }
-.tech { font-size: .95rem; }
+.tech { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; margin-top: .75rem; font-size: .95rem; }
+.tech li { display: flex; align-items: center; gap: .45rem; }
+.tech .icon { width: 18px; height: 18px; }
 .teaching { display: grid; gap: 1.5rem; }
 .logo { width: 52px; height: 52px; padding: 5px; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
 .teaching div { position: relative; padding-left: calc(52px + 1.25rem); min-height: 52px; }
