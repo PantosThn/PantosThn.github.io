@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thanos Pantos | Senior Data Scientist and AI Engineer</title>
+<meta name="description" content="Thanos Pantos is a Senior Data Scientist and AI Engineer at Elsevier, based in Athens. NLP, LLMs, agentic AI and teaching.">
+<link rel="canonical" href="https://pantosthn.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Thanos Pantos">
+<meta property="og:description" content="Senior Data Scientist and AI Engineer at Elsevier. NLP, LLMs, agentic AI and teaching.">
+<meta property="og:url" content="https://pantosthn.github.io/">
+<meta property="og:image" content="https://pantosthn.github.io/thanos.jpg">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..750&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="home" href="#main">Thanos Pantos</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#projects">Projects</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <div>
+      <h1>I build AI that helps scientists find answers.</h1>
+      <p class="lede">I'm Thanos, a Senior Data Scientist and AI Engineer at Elsevier. I work from Athens on language models, retrieval and agents for scientific research.</p>
+      <p class="actions">
+        <a class="button" href="https://www.linkedin.com/in/thanos-p-2080117b/">Connect on LinkedIn</a>
+        <a href="https://github.com/PantosThn">See my GitHub</a>
+      </p>
+    </div>
+
+    <figure class="tank">
+      <svg viewBox="0 0 400 340" role="img" aria-label="An oil tank seen from above. The shadow inside it shrinks as the tank fills.">
+        <defs><clipPath id="roof"><circle cx="165" cy="140" r="96"/></clipPath></defs>
+        <line class="ground-shadow" x1="165" y1="140" x2="231" y2="194"/>
+        <circle class="roof-dark" cx="165" cy="140" r="96"/>
+        <circle id="lit" class="roof-lit" cx="165" cy="140" r="96" clip-path="url(#roof)"/>
+        <circle class="rim" cx="165" cy="140" r="98"/>
+      </svg>
+      <div class="control">
+        <label for="level">Oil level</label>
+        <input id="level" type="range" min="0" max="100" value="45">
+        <output id="out" for="level">45% full</output>
+      </div>
+      <figcaption>How full is an oil tank, seen from space? The roof floats on the oil, so a wider shadow inside means an emptier tank. My <a href="https://github.com/PantosThn/Satellite-Oil-Storage-Monitoring">MSc thesis</a> measures this in satellite images. This is a simplified version.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap about" aria-label="About">
+    <img src="thanos.jpg" alt="Thanos Pantos" width="200" height="200">
+    <div>
+      <p>I started out in economics and moved into data in 2015. Since then I've worked in scientific publishing, banking, consumer data and shipping, on everything from forecasting models to multi-agent research tools.</p>
+      <p>Outside my main role I teach and mentor people getting started in data science and AI, which I've always enjoyed.</p>
+    </div>
+  </section>
+
+  <section class="wrap split" id="work">
+    <h2>Work</h2>
+    <ol class="jobs">
+      <li>
+        <span class="when">2024 to now</span>
+        <div><h3>Elsevier</h3><p class="role">Senior Data Scientist, AI Engineer</p>
+        <p>Agentic AI tools for scientific research, from retrieval and information extraction to multi-agent workflows.</p></div>
+      </li>
+      <li>
+        <span class="when">2023 to 2024</span>
+        <div><h3>Piraeus Bank</h3><p class="role">Senior Data Scientist</p>
+        <p>Found what customers ask the bank's virtual assistant most, using embeddings and topic modelling, and analysed sentiment in app store reviews.</p></div>
+      </li>
+      <li>
+        <span class="when">2019 to 2023</span>
+        <div><h3>Circana <small>(formerly IRi)</small></h3><p class="role">Data Scientist</p>
+        <p>Built an outlier detection service that cut the samples needed for debugging by 95%, and automated model training pipelines.</p></div>
+      </li>
+      <li>
+        <span class="when">2018 to 2019</span>
+        <div><h3>Signal Ocean</h3><p class="role">Data Scientist</p>
+        <p>Classified the cargo that vessels carry by combining several data sources, reaching an F1 score of 0.9.</p></div>
+      </li>
+      <li>
+        <span class="when">2015 to 2018</span>
+        <div><h3>xPlain</h3><p class="role">Junior Data Scientist</p>
+        <p>Collected and analysed social media data, and built sales forecasting models.</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap split" id="projects">
+    <h2>Projects</h2>
+    <ul class="projects">
+      <li><a href="https://github.com/PantosThn/Satellite-Oil-Storage-Monitoring"><h3>Satellite Oil Storage Monitoring</h3></a>
+        <p>Detects oil tanks in satellite images and estimates how much they hold from their shadows.</p>
+        <p class="tech">TensorFlow, YOLOv3, FastAPI, Streamlit</p></li>
+      <li><a href="https://github.com/PantosThn/rag-virtual-assistant-course"><h3>Greek Economy RAG Assistant</h3></a>
+        <p>A course project that answers questions about the Greek economy from Bank of Greece, IMF and Eurostat documents.</p>
+        <p class="tech">LangChain, LangGraph, FastAPI</p></li>
+      <li><a href="https://github.com/PantosThn/timeseries_tutorial"><h3>Time Series Tutorial</h3></a>
+        <p>Notebooks that take you from the basics to SARIMAX, Prophet and gradient boosting.</p>
+        <p class="tech">scikit-learn, LightGBM, XGBoost</p></li>
+      <li><a href="https://github.com/PantosThn/Merchant-Vessel-Sensor-Data-Pipeline"><h3>Merchant Vessel Sensor Pipeline</h3></a>
+        <p>Cleans position data from ships and adds sea-current features.</p>
+        <p class="tech">FastAPI, Pydantic, Docker</p></li>
+    </ul>
+  </section>
+
+  <section class="wrap split" id="teaching">
+    <h2>Teaching</h2>
+    <dl class="teaching">
+      <div><dt>ATH/TECH</dt><dd>Undergraduate Big Data, with hands-on labs in Spark and Databricks.</dd></div>
+      <div><dt>Code.Hub</dt><dd>Python, data science, machine learning and NLP for graduates and professionals.</dd></div>
+      <div><dt>Crimson Education</dt><dd>Mentoring for students.</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap split" id="education">
+    <h2>Education</h2>
+    <dl class="teaching">
+      <div><dt>MSc Data Science and Machine Learning</dt><dd>National Technical University of Athens, 9.1/10.</dd></div>
+      <div><dt>BSc Economics</dt><dd>University of Piraeus, first in class.</dd></div>
+      <div><dt>TensorFlow Developer Certificate</dt><dd><a href="https://www.credential.net/f14b9d58-7ae6-4d47-be33-b18393006aec">View the credential</a></dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Want to talk about AI, research tools or teaching?</h2>
+    <p class="actions">
+      <a class="button" href="https://www.linkedin.com/in/thanos-p-2080117b/">Message me on LinkedIn</a>
+      <a href="https://github.com/PantosThn">GitHub</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+  // The tank wall casts a shadow onto the floating roof; its length grows as the roof sinks.
+  const level = document.getElementById('level');
+  const lit = document.getElementById('lit');
+  const out = document.getElementById('out');
+  function draw() {
+    const empty = 1 - level.value / 100;
+    // Same direction and full length as the shadow on the ground (66, 54).
+    lit.setAttribute('cx', 165 + 66 * empty);
+    lit.setAttribute('cy', 140 + 54 * empty);
+    out.textContent = level.value + '% full';
+  }
+  level.addEventListener('input', draw);
+  draw();
+</script>
+</body>
+</html>
